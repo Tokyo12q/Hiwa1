@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Me</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f4f4f4;
+    }
+
+    .container {
+        max-width: 600px;
+        background: white;
+        margin: 40px auto;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+        text-align: center;
+        color: #333;
+    }
+
+    .profile-img {
+        width: 130px;
+        height: 130px;
+        border-radius: 50%;
+        display: block;
+        margin: 20px auto;
+        object-fit: cover;
+    }
+
+    p, ul { color: #555; }
+
+    input {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0 15px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-size: 15px;
+    }
+
+    .btn {
+        width: 100%;
+        padding: 10px;
+        background: #0077ff;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+    }
+
+    .btn:hover { background: #005fcc; }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>About Me</h1>
+
+    <img src="https://i.pravatar.cc/200?img=15" class="profile-img">
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione fugit natus minus, itaque, impedit accusamus ea,<br>
+         illum distinctio harum nemo laboriosam. Explicabo, consectetur maiores? Sint sit itaque repellat fuga quas.
+    </p>
+
+    <h3>My Interests</h3>
+    <ul>
+        <li>Coding</li>
+        <li>Design</li>
+        <li>Gaming</li>
+        <li>Music</li>
+    </ul>
+
+    <h3>Send Your Info</h3>
+
+    <!-- Form WITHOUT JavaScript -->
+    <form action="Show.html" method="get">
+        <input type="text" name="username" placeholder="Enter your name" required>
+        <input type="tel" name="mobile" placeholder="Enter your mobile number" required>
+        <button class="btn" type="submit">Send</button>
+    </form>
+
+</div>
+
+</body>
+</html>
